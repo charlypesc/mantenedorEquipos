@@ -1,0 +1,32 @@
+﻿<Window x:Class="MantenedorEquipos.views.AgregarEquipo"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MantenedorEquipos.views"
+        mc:Ignorable="d"
+        Title="AgregarEquipo" Height="450" Width="800">
+    <StackPanel Margin="20">
+        <Label x:Name="labelNombreEquipo" Content="Nombre del Equipo:"/>
+        <TextBox x:Name="textBoxNombreEquipo"/>
+
+        <Label x:Name="labelCantidadJugadores" Content="Cantidad de Jugadores:"/>
+        <TextBox x:Name="textBoxCantidadJugadores" 
+                 PreviewTextInput="textBoxCantidadJugadores_PreviewTxt"/>
+
+        <Label x:Name="labelNombreDT" Content="Nombre DT:"/>
+        <TextBox x:Name="textBoxNombreDT"/>
+
+        <Label x:Name="labelTipoEquipo" Content="Tipo de Equipo:"/>
+        <TextBox x:Name="textBoxTipoEquipo"/>
+
+        <Label x:Name="labelCapitanEquipo" Content="Capitán del Equipo:"/>
+        <TextBox x:Name="textBoxCapitanEquipo"/>
+
+        <Label x:Name="labelTieneSub21" Content="¿Tiene Sub-21?"/>
+        <CheckBox x:Name="checkBoxTieneSub21" Margin="0,0,0,10"/>
+
+        <Button x:Name="btnGuardar" Content="Guardar" 
+                Margin="0,10,0,0" Click="btnGuardar_Click" Width="199"/>
+    </StackPanel>
+</Window>

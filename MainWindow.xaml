@@ -1,0 +1,22 @@
+﻿<Window x:Class="MantenedorEquipos.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MantenedorEquipos"
+        mc:Ignorable="d"
+        Title="Campeonato Regional de Fútbol" Height="400" Width="600">
+    <DockPanel>
+        <Menu x:Name="menuPrincipal" DockPanel.Dock="Top">
+            <MenuItem x:Name="menuItemEquipo" Header="Equipo">
+                <MenuItem x:Name="menuItemAgregar" Header="Agregar" Click="menuItemAgregar_Click"/>
+                <MenuItem x:Name="menuItemListarTodos" Header="Listar todos" Click="menuItemListarTodos_Click"/>
+            </MenuItem>
+            <MenuItem x:Name="menuItemInformacion" Header="Información">
+                <MenuItem x:Name="menuItemAcercaDe" Header="Acerca de" Click="menuItemAcercaDe_Click"/>
+            </MenuItem>
+        </Menu>
+        <Label x:Name="labelBienvenida" Content="Bienvenido al Sistema de Administración de Equipos"
+               HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16"/>
+    </DockPanel>
+</Window>

@@ -1,0 +1,34 @@
+﻿<Window x:Class="MantenedorEquipos.views.ListarEquipo"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MantenedorEquipos.views"
+        mc:Ignorable="d"
+        Title="ListarEquipo" Height="450" Width="800">
+    <Grid Margin="10">
+        <DataGrid x:Name="dataGridEquipos" AutoGenerateColumns="False"
+                  IsReadOnly="True" CanUserAddRows="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn x:Name="columnNombreEquipo" Header="Nombre Equipo" Binding="{Binding NombreEquipo}" Width="150"/>
+                <DataGridTextColumn x:Name="columnCantidadJugadores" Header="Jugadores" Binding="{Binding CantidadJugadores}" Width="70"/>
+                <DataGridTextColumn x:Name="columnNombreDT" Header="DT" Binding="{Binding NombreDT}" Width="130"/>
+                <DataGridTextColumn x:Name="columnTipoEquipo" Header="Tipo Equipo" Binding="{Binding TipoEquipo}" Width="100"/>
+                <DataGridTextColumn x:Name="columnCapitanEquipo" Header="Capitán" Binding="{Binding CapitanEquipo}" Width="130"/>
+                <DataGridCheckBoxColumn x:Name="columnTieneSub21" Header="Sub-21" Binding="{Binding TieneSub21}" Width="60"/>
+                <DataGridTemplateColumn x:Name="columnAcciones" Header="Acciones" Width="160">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <Button x:Name="btnActualizar" Content="Actualizar" Margin="2"
+                                        Click="btnActualizar_Click" Tag="{Binding}"/>
+                                <Button x:Name="btnEliminar" Content="Eliminar" Margin="2"
+                                        Click="btnEliminar_Click" Tag="{Binding}"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>
